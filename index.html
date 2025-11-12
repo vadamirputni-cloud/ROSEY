@@ -1,0 +1,219 @@
+f
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kavingo Junior School LMS</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    /* --- Basic CSS --- */
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      scroll-behavior: smooth; /* Smooth scrolling */
+    }
+
+    header {
+      background-color: #1e3a8a;
+      color: white;
+      padding: 20px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .header-content {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .profile img {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      border: 2px solid white;
+    }
+
+    nav {
+      margin-top: 10px;
+      display: flex;
+      gap: 15px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      padding: 8px 12px;
+      border-radius: 5px;
+      transition: background-color 0.3s;
+    }
+
+    nav a:hover {
+      background-color: #3749ab;
+    }
+
+    section {
+      padding: 40px 20px;
+      border-bottom: 1px solid #ddd;
+    }
+
+    h2 {
+      margin-bottom: 15px;
+      color: #1e3a8a;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 20px;
+    }
+
+    table, th, td {
+      border: 1px solid #ccc;
+    }
+
+    th, td {
+      padding: 10px;
+      text-align: center;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #1e3a8a;
+      color: white;
+    }
+
+    /* Contact form */
+    form {
+      max-width: 500px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    input, textarea {
+      padding: 10px;
+      font-size: 1rem;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+
+    input[type="submit"] {
+      background-color: #1e3a8a;
+      color: white;
+      border: none;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    input[type="submit"]:hover {
+      background-color: #3749ab;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-content">
+      <div class="school-info">
+        <h1>🎓 Kavingo Junior School LMS</h1>
+        <p>Teacher: ROSE</p>
+      </div>
+      <div class="profile">
+        <img src="rose.jpg" alt="Teacher Profile" id="teacherPhoto">
+      </div>
+    </div>
+
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#students">Students</a>
+      <a href="#marks">Marks</a>
+      <a href="#assignments">Assignments</a>
+      <a href="#video-section">Lessons</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="home">
+    <h2>Welcome to Kavingo Junior School LMS</h2>
+    <p>Manage your students, assignments, attendance, marks, and digital lessons easily.</p>
+  </section>
+
+  <section id="students">
+    <h2>📋 Class Attendance (Mon–Fri)</h2>
+    <table>
+      <tr>
+        <th>Student Name</th>
+        <th>Mon</th>
+        <th>Tue</th>
+        <th>Wed</th>
+        <th>Thu</th>
+        <th>Fri</th>
+      </tr>
+      <tr><td>Musa David</td><td>✅</td><td>✅</td><td>✅</td><td>❌</td><td>✅</td></tr>
+      <tr><td>Yere Kiprop</td><td>✅</td><td>❌</td><td>✅</td><td>✅</td><td>✅</td></tr>
+      <tr><td>Odhiambo Musa</td><td>❌</td><td>✅</td><td>✅</td><td>✅</td><td>❌</td></tr>
+      <tr><td>Joseph Nyongesa</td><td>✅</td><td>✅</td><td>✅</td><td>✅</td><td>✅</td></tr>
+      <tr><td>Rose Mercy</td><td>✅</td><td>❌</td><td>✅</td><td>✅</td><td>✅</td></tr>
+    </table>
+  </section>
+
+  <section id="marks">
+    <h2>📝 Students Marks</h2>
+    <table>
+      <tr>
+        <th>Student Name</th>
+        <th>CRE</th>
+        <th>Business Studies</th>
+      </tr>
+      <tr><td>Musa David</td><td>78</td><td>85</td></tr>
+      <tr><td>Yere Kiprop</td><td>88</td><td>75</td></tr>
+      <tr><td>Odhiambo Musa</td><td>60</td><td>70</td></tr>
+      <tr><td>Joseph Nyongesa</td><td>95</td><td>90</td></tr>
+      <tr><td>Rose Mercy</td><td>82</td><td>78</td></tr>
+    </table>
+  </section>
+
+  <section id="assignments">
+    <h2>📘 Class Assignment</h2>
+    <p>Read or download the assignment below:</p>
+    <iframe src="PDF2.pdf" width="100%" height="600px" title="Assignment PDF"></iframe>
+    <p>
+      <a href="Assignment1.pdf" download style="color: #1e3a8a; font-weight: bold;">
+        ⬇️ Download Assignment (PDF)
+      </a>
+    </p>
+  </section>
+
+  <section id="video-section">
+    <h2>🎥 Lesson Video</h2>
+    <p>Watch your uploaded lesson below.</p>
+    <video id="lessonVideo" width="600" height="340" controls>
+      <source src="VEDIO.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+  </section>
+
+  <section id="contact">
+    <h2>📧 Contact Teacher</h2>
+    <form>
+      <input type="text" name="name" placeholder="Ms Rose" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <textarea name="message" rows="5" placeholder="rosek@gmail.com" required></textarea>
+      <input type="submit" value="Send Message">
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Kavingo Junior School</p>
+  </footer>
+
+</body>
+</html>
+
+
+
